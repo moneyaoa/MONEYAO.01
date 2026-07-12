@@ -1,0 +1,6 @@
+{
+  "name": "MoneyAO",
+  "description": "Plataforma de Investimentos e Aportes MoneyAO com planos automáticos, programa de afiliados de até 3 níveis e painel de auditoria administrativa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

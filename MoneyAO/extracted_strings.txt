@@ -1,0 +1,76 @@
+Found 52 filtered strings:
+
+- )}catch(fe){console.error(fe)}finally{y(null)}},zn=async(_,fe)=>{if(window.confirm(`ATENÇÃO DE SEGURANÇA CRÍTICA!
+
+Tem certeza absoluta que deseja excluir definitivamente o utilizador ${fe} (${_}) do sistema?
+
+Esta ação é IRREVERSÍVEL e removerá completamente:
+- Perfil do utilizador
+- Todos os depósitos efetuados
+- Todos os investimentos ativos
+- Todas as comissões de rede geradas
+- Todo o histórico de transações
+
+Deseja continuar?`)){y(`delete_user_${_}`);try{const ut=await fetch(
+- ),Ge=K.filter(Ut=>{const Yt=new Date(Ut.createdAt);return Yt.getDate()===xe.getDate()&&Yt.getMonth()===xe.getMonth()&&Yt.getFullYear()===xe.getFullYear()}).reduce((Ut,Yt)=>Ut+Number(Yt.amount||0),0);return{dia:Pe,rendimento:Ge}})},[zn,n]),Fn=w.useMemo(()=>{if(nn.length===0)return{total:0,avg:0,max:0};const K=nn.reduce((xe,Pe)=>xe+Pe.rendimento,0),se=K/nn.length,ye=Math.max(...nn.map(xe=>xe.rendimento),0);return{total:K,avg:se,max:ye}},[nn]),[xn,_]=w.useState(
+- );xe.push({dia:Yt,rendimento:Math.round(ye),lucroDiario:Math.round(se)})}return xe},[An,n]),Me=w.useMemo(()=>{if(fe.length===0)return{total:0,dailyRate:0};const K=fe[fe.length-1].rendimento,se=fe[0].lucroDiario;return{total:K,dailyRate:se}},[fe]),ut=Zp.find(K=>K.id===tn)||Zp[0],_r=ut.dailyReturn*Ys;ut.aporte+_r,(_r/ut.aporte*100).toFixed(0);const Qr=()=>{if(Y===
+- ATENÇÃO DE SEGURANÇA CRÍTICA!
+
+Tem certeza absoluta que deseja excluir definitivamente o utilizador ${fe} (${_}) do sistema?
+
+Esta ação é IRREVERSÍVEL e removerá completamente:
+- Perfil do utilizador
+- Todos os depósitos efetuados
+- Todos os investimentos ativos
+- Todas as comissões de rede geradas
+- Todo o histórico de transações
+
+Deseja continuar?
+- ,answer:'Os Códigos de Presentes são bónus especiais gerados e distribuídos exclusivamente pelo Administrador da plataforma (por exemplo, em eventos especiais, no grupo de trabalho ou bónus por fidelidade). Pode resgatá-los clicando no botão
+- ,answer:'Para depositar, aceda ao painel principal (Dashboard), selecione o método de depósito de sua preferência (Transferência Bancária ou Cripto), insira o valor desejado (mínimo de 8.000 Kz) e clique em
+- (12.4 MB) está sendo descarregado. Se solicitado, ative a opção de instalar fontes desconhecidas para concluir a instalação no seu Android de forma totalmente segura.'),window.scrollTo({top:0,behavior:
+- ,children:fe.map((K,se)=>{var Ge;const ye=((Ge=fe[fe.length-1])==null?void 0:Ge.rendimento)||1,xe=Math.min(100,Math.max(5,K.rendimento/ye*100)),Pe=se===0||se===9||se===19||se===29;return u.jsxs(
+- no topo da página. Lá encontrará o seu Link de Convite exclusivo e o Código de Afiliado. Pode partilhá-los diretamente através do WhatsApp, redes sociais ou SMS com um simples clique no botão
+- , selecione o montante e envie a imagem ou foto do comprovativo bancário legítimo. Nossa equipa de suporte validará o documento no prazo padrão de 30 minutos a 2 horas.'})]}),u.jsxs(
+- . Transfira o valor exato indicado para a conta de destino indicada e envie o comprovativo no formulário. A nossa equipa validará o seu depósito em menos de 2 horas.'},{id:
+- )}catch(fe){console.error(fe)}finally{y(null)}},ne=async(_,fe)=>{if(window.confirm(`Deseja eliminar definitivamente o código de presente
+- )} Kz foi recusado e o saldo foi devolvido.`)))}),(q||le)&&localStorage.setItem(Y,JSON.stringify(R))}catch(Y){console.error(
+- O seu levantamento de ${Math.abs(Number(pe.amount)).toLocaleString("pt-PT")} Kz foi recusado e o saldo foi devolvido.
+- },{id:"faq-7",category:"general",question:"O que são e como funcionam os Códigos de Presentes (Gift Codes)?",answer:
+- O comprovativo do seu depósito de ${Number(pe.amount).toLocaleString("pt-PT")} Kz foi rejeitado pelo administrador.
+- ,document.body.appendChild(K),K.click(),document.body.removeChild(K),m('Download iniciado! O aplicativo oficial
+- ,children:nn.map((K,se)=>{const ye=Fn.max||1,xe=Math.min(100,Math.max(8,K.rendimento/ye*100));return u.jsxs(
+- O seu levantamento de ${Math.abs(Number(pe.amount)).toLocaleString("pt-PT")} Kz foi concluído com sucesso.
+- Recebeu +${Number(pe.amount).toLocaleString("pt-PT")} Kz de rendimento da sua aplicação (${pe.details}).
+- Recuperações (${r.recoveryRequests?r.recoveryRequests.filter(_=>_.status==="pending").length:0})
+- O seu depósito de ${Number(pe.amount).toLocaleString("pt-PT")} Kz foi creditado na sua conta.
+- O seu depósito de ${Number(pe.amount).toLocaleString("pt-PT")} Kz foi aprovado com sucesso!
+- Recebeu +${Number(pe.amount).toLocaleString("pt-PT")} Kz de bónus por recomendação direta.
+- na área do seu Perfil no Dashboard. O saldo bónus é creditado imediatamente.'},{id:
+- ,label:`Recuperações (${r.recoveryRequests?r.recoveryRequests.filter(_=>_.status===
+- ,`O comprovativo do seu depósito de ${Number(pe.amount).toLocaleString(
+- ,children:n?`Projeção: ${t[0].payload.dia}`:t[0].payload.dia}),u.jsxs(
+- )} Kz de rendimento da sua aplicação (${pe.details}).`):pe.type===
+- )?`comprovativo_${b.id}.pdf`:`comprovativo_${b.id}.png`,className:
+- ,{href:b.receiptUrl,download:`comprovativo_${b.id}.pdf`,className:
+- Deseja eliminar definitivamente o código de presente "${fe}"?
+- ,`O seu depósito de ${Number(pe.amount).toLocaleString(
+- ,label:`Comissões Rede (${r.commissions.length})`},{id:
+- :xe?`Comprar Plano (${K.aporte.toLocaleString()} Kz)`:
+- )} Kz de bónus por recomendação direta.`):pe.type===
+- ,children:[t[0].payload.lucroDiario.toLocaleString(
+- Comprar Plano (${K.aporte.toLocaleString()} Kz)
+- ,label:`Planos AO (${Zr.length} Ativos)`},{id:
+- )} Kz foi concluído com sucesso.`):pe.type===
+- Comissões Rede (${r.commissions.length})
+- ,label:`Depósitos (${Zs.length})`},{id:
+- ,children:[K.rendimento.toLocaleString(
+- Planos AO (${Zr.length} Ativos)
+- ,label:`Usuários (${Tt})`},{id:
+- ,K.lucroDiario.toLocaleString(
+- Projeção: ${t[0].payload.dia}
+- Depósitos (${Zs.length})
+- comprovativo_${b.id}.png
+- comprovativo_${b.id}.pdf
+- ,children:'Vá ao menu
+- Usuários (${Tt})
